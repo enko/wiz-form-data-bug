@@ -1,0 +1,15 @@
+{
+  "name": "form-data-example",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "commit-and-tag-version": "^12.6.0"
+  }
+}
